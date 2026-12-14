@@ -1,0 +1,1 @@
+Engineering Studio portfolio — Nasir Iqbal. Open index.html in a browser. Static HTML/CSS/JS with local assets. Before publishing, verify permission to disclose employer and research material. No contact form submission service: mailto only.
